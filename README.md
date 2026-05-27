@@ -4,8 +4,8 @@ Claude-powered resume parser — extracts structured data, scores candidates aga
 
 ## Setup
 
-### 1. Get your Anthropic API Key
-- Go to https://console.anthropic.com
+### 1. Get your Groq API Key
+- Go to https://console.groq.com/keys
 - Create an API key
 
 ### 2. Install & Run
@@ -14,7 +14,7 @@ No npm install needed — uses only Node.js built-ins.
 
 ```bash
 # Set your API key
-export ANTHROPIC_API_KEY=sk-ant-xxxxxxxxxxxx
+export Groq_API_KEY=sk-ant-xxxxxxxxxxxx
 
 # Start the server
 node server.js
@@ -38,4 +38,4 @@ http://localhost:3000
 
 ## Requirements
 - Node.js 14+
-- Anthropic API key
+- Groq API key
