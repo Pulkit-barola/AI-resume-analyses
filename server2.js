@@ -20,7 +20,7 @@ try {
   console.log(".env not found, using system env");
 }
 
-const PORT = 3000;
+const PORT = process.env.PORT || 3000;
 const GROQ_API_KEY = process.env.GROQ_API_KEY;
 console.log("GROQ KEY:", GROQ_API_KEY ? "LOADED" : "MISSING");
 
